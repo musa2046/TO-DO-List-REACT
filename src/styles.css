@@ -1,0 +1,49 @@
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(230, 230, 173);
+}
+.App {
+  font-family: sans-serif;
+  text-align: center;
+  background-color: rgb(226, 226, 218);
+  height: 80vh;
+  width: 50vw;
+  border-radius: 30px ;
+  box-shadow: 8px 8px 10px rgba(0, 0, 0, 0.5);
+h1{
+  width: 20vw;
+  margin: 20px auto;
+  border-radius: 30px;
+  padding: 10px;
+  background-color: rgb(221, 183, 111);
+}
+button{
+  padding: 10px 20px;
+  margin-left: 10px;
+  border-radius: 10px;
+  background-color:  rgb(198, 198, 247);
+}
+input{
+  background-color: rgb(226, 226, 218);
+  padding: 10px 20px;
+  border: none;
+  border-bottom: 4px dashed  rgb(221, 183, 111) ;
+  color: rgb(161, 161, 221);
+  font-size: large;
+}
+input:focus {
+  outline:1px solid  rgb(226, 226, 218);
+  border-bottom: 4px dashed  rgb(221, 183, 111) ;
+  /* border: none; */
+
+  /* Optional visual feedback */
+}
+}
+li{
+  width: 20vw;
+  margin: 20px auto;
+  color: rgb(161, 161, 221);
+  font-size: large;
+}
